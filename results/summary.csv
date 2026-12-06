@@ -1,0 +1,7 @@
+loan_count,setup,overdue_rows,median_execution_ms,scan_types,indexes_used,test_index_bytes
+10000,baseline,200,0.048,"Bitmap Heap Scan, Bitmap Index Scan",loans_one_open_per_copy,0
+10000,full,200,0.047,"Bitmap Heap Scan, Bitmap Index Scan",loans_one_open_per_copy,98304
+10000,partial,200,0.019,Index Scan,loans_due_experiment,16384
+100000,baseline,2000,0.4305,"Bitmap Heap Scan, Bitmap Index Scan",loans_one_open_per_copy,0
+100000,full,2000,0.427,"Bitmap Heap Scan, Bitmap Index Scan",loans_one_open_per_copy,712704
+100000,partial,2000,0.166,Index Scan,loans_due_experiment,57344
